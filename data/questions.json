@@ -1,0 +1,293 @@
+[
+    {
+        "id": "uji-1",
+        "judul": "Profil Sekolah Digital",
+        "deskripsi": "Buatlah sebuah website sederhana berbasis HTML yang menampilkan **profil sekolah**, informasi umum, serta halaman kontak. Website harus memiliki struktur dokumen yang benar, navigasi antar halaman, dan menggunakan elemen HTML secara tepat.\r\n\r\nWebsite wajib terdiri dari tepat 3 file HTML:\r\n`index.html` → halaman beranda\r\n`profil.html` → informasi sekolah\r\n`kontak.html` → form kontak\r\n\r\nSetiap file HTML wajib memiliki:\r\nStruktur dokumen HTML lengkap (`<!DOCTYPE html>`, `<html>`, `<head>`, `<body>`)\r\nJudul halaman (`<title>`)\r\n\r\nGunakan **heading** (`<h1>`–`<h3>`) dan **paragraf** (`<p>`) secara hierarkis dan benar.\r\n\r\nBuat **menu navigasi** menggunakan:\r\nElemen `<nav>`\r\nList (`<ul>` dan `<li>`)\r\nLink (`<a>`) yang menghubungkan ketiga halaman\r\n\r\nHalaman **profil.html** wajib memuat:\r\nMinimal **1 gambar** sekolah menggunakan `<img>`\r\n1 tabel** berisi data sekolah (contoh: nama sekolah, alamat, akreditasi, jumlah jurusan)\r\n\r\nHalaman **kontak.html** wajib memuat:\r\nForm dengan field:\r\nNama\r\nEmail\r\nPesan\r\nTombol submit\r\n\r\nGunakan minimal **3 elemen HTML semantik**, seperti:\r\n`<header>`, `<main>`, `<section>`, `<footer>`",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "profil.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "kontak.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "school.jpg",
+                "url": "assets\/images\/school.jpg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    },
+    {
+        "id": "uji-2",
+        "judul": "Website Informasi Wisata Daerah",
+        "deskripsi": "Buatlah website informasi wisata daerah menggunakan HTML murni yang menampilkan daftar wisata, detail data wisata, serta form pencarian sederhana.\r\n\r\nWebsite **wajib terdiri dari tepat 3 file HTML**:\r\n`index.html` → beranda\r\n`wisata.html` → daftar & data wisata\r\n`pencarian.html` → form pencarian wisata\r\n\r\nSetiap halaman wajib memiliki:\r\nStruktur dokumen HTML lengkap\r\nHeading utama (`<h1>`)\r\n\r\nNavigasi halaman dibuat menggunakan:\r\nList (`<ul>`, `<li>`)\r\nLink (`<a>`)\r\n\r\nHalaman **index.html** wajib memuat:\r\nPenjelasan singkat tentang wisata daerah\r\nList jenis wisata (alam, budaya, kuliner, dll)\r\n\r\nHalaman **wisata.html** wajib memuat:\r\nMinimal **2 gambar** tempat wisata\r\n1 tabel** data wisata (nama tempat, lokasi, harga tiket)\r\n\r\nHalaman **pencarian.html** wajib memuat:\r\nForm pencarian dengan:\r\nInput text\r\nSelect kategori wisata\r\nTombol submit\r\n\r\nGunakan minimal **4 elemen HTML semantik**:\r\nContoh: `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`\r\n\r\nKonten harus informatif dan menggunakan bahasa yang sopan.",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "wisata.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "pencarian.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "wisata1.jpeg",
+                "url": "assets\/images\/wisata1.jpeg"
+            },
+            {
+                "name": "wisata2.jpg",
+                "url": "assets\/images\/wisata2.jpg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    },
+    {
+        "id": "uji-3",
+        "judul": "Website Portofolio Siswa",
+        "deskripsi": "Buatlah website portofolio pribadi sederhana menggunakan HTML untuk menampilkan profil diri, daftar keterampilan, serta form kontak. Website harus memiliki navigasi yang jelas dan struktur HTML yang rapi.\r\n\r\nWebsite **wajib terdiri dari tepat 3 file HTML**:\r\n`index.html` → beranda & ringkasan profil\r\n`profil.html` → detail profil dan keterampilan\r\n`kontak.html` → form kontak\r\n\r\nSetiap file wajib memiliki:\r\nStruktur dokumen HTML lengkap\r\nElemen `<title>`\r\n\r\nGunakan **heading** dan **paragraf** secara berjenjang dan sesuai isi.\r\n\r\nNavigasi antar halaman dibuat menggunakan:\r\nElemen `<nav>`\r\nList (`<ul>`, `<li>`)\r\nLink (`<a>`)\r\n\r\nHalaman **profil.html** wajib memuat:\r\nMinimal **1 gambar** foto profil\r\n**List keterampilan** (boleh berupa ordered atau unordered list)\r\n**1 tabel** riwayat pendidikan atau pengalaman\r\n\r\nHalaman **kontak.html** wajib memuat:\r\nForm dengan field:\r\nNama\r\nEmail\r\nPesan\r\nTombol submit\r\n\r\nGunakan minimal **4 elemen HTML semantik**, seperti:\r\n`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "profil.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "kontak.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "profil.jpg",
+                "url": "assets\/images\/profil.jpg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    },
+    {
+        "id": "uji-4",
+        "judul": "Website Data Ekstrakurikuler Sekolah",
+        "deskripsi": "Buatlah website informasi ekstrakurikuler sekolah yang menampilkan daftar kegiatan, detail data ekstrakurikuler, serta form pendaftaran sederhana menggunakan HTML.\r\n\r\nWebsite **wajib terdiri dari tepat 3 file HTML**:\r\n`index.html` → beranda informasi ekstrakurikuler\r\n`ekskul.html` → daftar dan data ekstrakurikuler\r\n`daftar.html` → form pendaftaran\r\n\r\nSetiap halaman wajib memiliki:\r\nStruktur HTML lengkap\r\nHeading utama (`<h1>`)\r\n\r\nBuat menu navigasi antar halaman menggunakan:\r\nList\r\nLink\r\n\r\nHalaman **index.html** wajib memuat:\r\nPenjelasan singkat tentang kegiatan ekstrakurikuler\r\nList jenis ekstrakurikuler\r\n\r\nHalaman **ekskul.html** wajib memuat:\r\nMinimal **1 gambar** kegiatan ekstrakurikuler\r\n1 tabel** data ekstrakurikuler (nama kegiatan, hari latihan, pembina)\r\n\r\nHalaman **daftar.html** wajib memuat:\r\nForm pendaftaran dengan field:\r\nNama siswa\r\nKelas\r\nPilihan ekstrakurikuler (select)\r\nAlasan mengikuti\r\nTombol submit\r\n\r\nGunakan minimal **4 elemen HTML semantik**.\r\n\r\nKonten harus ditulis dengan bahasa yang jelas dan sopan.",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "ekskul.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "daftar.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "ekskul.jpeg",
+                "url": "assets\/images\/ekskul.jpeg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    },
+    {
+        "id": "uji-5",
+        "judul": "Website Informasi Perpustakaan Sekolah",
+        "deskripsi": "Buatlah website informasi perpustakaan sekolah menggunakan HTML untuk menampilkan profil perpustakaan, daftar koleksi buku, serta form peminjaman sederhana.\r\n\r\nWebsite **wajib terdiri dari tepat 3 file HTML**:\r\n`index.html` → beranda informasi perpustakaan\r\n`koleksi.html` → data koleksi buku\r\n`peminjaman.html` → form peminjaman buku\r\n\r\nSetiap file HTML wajib memiliki:\r\nStruktur dokumen HTML lengkap\r\nElemen `<title>`\r\n\r\nGunakan **heading** dan **paragraf** untuk menjelaskan konten.\r\nBuat **menu navigasi** menggunakan:\r\nElemen `<nav>`\r\nList (`<ul>`, `<li>`)\r\nLink (`<a>`) yang saling terhubung\r\n\r\nHalaman **koleksi.html** wajib memuat:\r\nMinimal **1 gambar** perpustakaan atau buku\r\n**1 tabel** data buku (judul, penulis, tahun terbit)\r\n\r\n\r\nHalaman **peminjaman.html** wajib memuat:\r\nForm peminjaman dengan field:\r\nNama peminjam\r\nJudul buku\r\nTanggal pinjam\r\nTanggal kembali\r\nTombol submit\r\n\r\nGunakan minimal **4 elemen HTML semantik**",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "koleksi.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "peminjaman.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "perpustakaan.jpg",
+                "url": "assets\/images\/perpustakaan.jpg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    },
+    {
+        "id": "uji-6",
+        "judul": "Website Jadwal Kegiatan Sekolah",
+        "deskripsi": "Buatlah website jadwal kegiatan sekolah yang menampilkan informasi kegiatan, detail jadwal dalam bentuk tabel, serta form usulan kegiatan menggunakan HTML.\r\n\r\nWebsite **wajib terdiri dari tepat 3 file HTML**:\r\n`index.html` → beranda kegiatan sekolah\r\n`jadwal.html` → tabel jadwal kegiatan\r\n`usulan.html` → form usulan kegiatan\r\n\r\nSetiap halaman wajib memiliki:\r\nStruktur HTML lengkap\r\nHeading utama (`<h1>`)\r\n\r\nNavigasi antar halaman dibuat menggunakan:\r\nList dan link\r\n\r\nHalaman **index.html** wajib memuat:\r\nPenjelasan singkat tentang kegiatan sekolah\r\nList jenis kegiatan (akademik, non-akademik, dll)\r\n\r\nHalaman **jadwal.html** wajib memuat:\r\n1 tabel** jadwal kegiatan (nama kegiatan, tanggal, tempat)\r\nMinimal **1 gambar** kegiatan sekolah\r\n\r\nHalaman **usulan.html** wajib memuat:\r\nForm usulan dengan field:\r\nNama pengusul\r\nNama kegiatan\r\nJenis kegiatan (select)\r\nDeskripsi singkat\r\nTombol submit\r\n\r\nGunakan minimal **4 elemen HTML semantik**.\r\n\r\nKonten harus informatif dan rapi.",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "jadwal.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "usulan.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "kegiatan.jpeg",
+                "url": "assets\/images\/kegiatan.jpeg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    },
+    {
+        "id": "uji-7",
+        "judul": "Website Informasi Kantin Sekolah",
+        "deskripsi": "Buatlah website informasi kantin sekolah yang menampilkan profil kantin, daftar menu makanan dan minuman, serta form pemesanan sederhana menggunakan HTML.\r\n\r\nWebsite **wajib terdiri dari tepat 3 file HTML**:\r\n`index.html` → beranda informasi kantin\r\n`menu.html` → daftar menu makanan dan minuman\r\n`pesan.html` → form pemesanan\r\n\r\nSetiap file HTML wajib memiliki:\r\nStruktur dokumen HTML lengkap\r\nElemen `<title>`\r\n\r\nGunakan **heading** dan **paragraf** secara tepat.\r\n\r\nBuat **menu navigasi** menggunakan:\r\nElemen `<nav>`\\\r\nList (`<ul>`, `<li>`)\r\nLink (`<a>`) antar halaman\r\n\r\nHalaman **menu.html** wajib memuat:\r\nMinimal **1 gambar** kantin atau makanan\r\n**1 tabel** menu (nama menu, jenis, harga)\r\n\r\nHalaman **pesan.html** wajib memuat:\r\nForm pemesanan dengan field:\r\nNama pemesan\r\nPilihan menu (select)\r\nJumlah\r\nCatatan tambahan\r\nTombol submit\r\n\r\nGunakan minimal **4 elemen HTML semantik**, misalnya:\r\n`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`",
+        "tipe": "multi_page",
+        "files": [
+            {
+                "name": "index.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "menu.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            },
+            {
+                "name": "pesan.html",
+                "template": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Judul<\/title>\n<\/head>\n<body>\n  <!-- tulis kode di sini -->\n<\/body>\n<\/html>"
+            }
+        ],
+        "images": [
+            {
+                "name": "kantin.jpg",
+                "url": "assets\/images\/kantin.jpg"
+            }
+        ],
+        "grading_criteria": {
+            "has_h1": {
+                "type": "exists",
+                "points": 20
+            },
+            "has_img": {
+                "type": "count",
+                "points": 20,
+                "min": 1
+            },
+            "valid_html": {
+                "type": "exists",
+                "points": 60
+            }
+        }
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": "testtimer",
+        "nama": "Sesi Latihan",
+        "token": "LAT123",
+        "is_practice": true,
+        "durasi": 60,
+        "kelas": [
+            "XI RPL 1"
+        ],
+        "waktu_mulai": null,
+        "waktu_selesai": null
+    },
+    {
+        "id": "pplg1-1",
+        "nama": "PPLG 1 Kloter 1",
+        "token": "87552",
+        "is_practice": false,
+        "durasi": 1500,
+        "kelas": [
+            "X PPLG 1-1"
+        ],
+        "waktu_mulai": null,
+        "waktu_selesai": null
+    },
+    {
+        "id": "pplg1-2",
+        "nama": "PPLG 1 Kloter 2",
+        "token": "XYZBA",
+        "is_practice": false,
+        "durasi": 1500,
+        "kelas": [
+            "X PPLG 1-2"
+        ],
+        "waktu_mulai": null,
+        "waktu_selesai": null
+    }
+]

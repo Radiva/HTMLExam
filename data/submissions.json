@@ -1,0 +1,52 @@
+[
+    {
+        "id": "12345_testtimer_1770868278",
+        "nis": "12345",
+        "nama": "Ahmad Rizki",
+        "kelas": "XI RPL 1",
+        "session_id": "testtimer",
+        "session_name": "Sesi Latihan",
+        "question_id": "uji-5",
+        "files": [
+            "index.html",
+            "koleksi.html",
+            "peminjaman.html"
+        ],
+        "upload_path": "D:\\Laragon\\www\\ujianhtmltest\/uploads\/submissions\/12345\/testtimer\/",
+        "submitted_at": "2026-02-12 03:51:18",
+        "time_taken": 63,
+        "score": 60,
+        "grading_details": [
+            {
+                "question_id": "uji-5",
+                "question_title": "Website Informasi Perpustakaan Sekolah",
+                "score": 60,
+                "max_score": 100,
+                "criteria": {
+                    "has_h1": {
+                        "passed": false,
+                        "points": 0,
+                        "max_points": 20,
+                        "count": 0,
+                        "message": ""
+                    },
+                    "has_img": {
+                        "passed": false,
+                        "points": 0,
+                        "max_points": 20,
+                        "count": 0,
+                        "message": "Found: 0, Required: >= 1"
+                    },
+                    "valid_html": {
+                        "passed": true,
+                        "points": 60,
+                        "max_points": 60,
+                        "count": 0,
+                        "message": ""
+                    }
+                }
+            }
+        ],
+        "graded_at": "2026-02-12 03:51:18"
+    }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "nis": "12345",
+    "nama": "Ahmad Rizki",
+    "tanggal_lahir": "15/08/2008",
+    "kelas": "XI RPL 1"
+  },
+  {
+    "nis": "12346",
+    "nama": "Siti Nurhaliza",
+    "tanggal_lahir": "20/03/2008",
+    "kelas": "XI RPL 1"
+  },
+  {
+    "nis": "12347",
+    "nama": "Budi Santoso",
+    "tanggal_lahir": "10/12/2008",
+    "kelas": "XI RPL 2"
+  }
+]
